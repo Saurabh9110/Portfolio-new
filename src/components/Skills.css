@@ -1,0 +1,84 @@
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.skill-group { height: 100%; }
+
+.skill-group-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  font-family: 'Fira Code', monospace;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.tech-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.soft-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Tech chip */
+.chip-tech {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: var(--transition);
+  white-space: nowrap;
+}
+.chip-tech:hover {
+  border-color: var(--border-accent);
+  background: var(--accent-dim);
+  transform: translateY(-2px);
+}
+.chip-icon {
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Soft skill chip */
+.chip-soft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: var(--transition);
+}
+.chip-soft:hover {
+  border-color: rgba(124, 58, 237, 0.4);
+  background: var(--accent2-dim);
+  transform: translateX(4px);
+}
+
+.chip-emoji { font-size: 1.2rem; }
+.chip-label { font-weight: 500; }
+
+@media (max-width: 900px) {
+  .skills-grid { grid-template-columns: 1fr; }
+}

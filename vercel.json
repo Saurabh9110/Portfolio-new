@@ -1,4 +1,0 @@
-{
-  "buildCommand": "cd saurabh-portfolio && npm install && npm run build",
-  "outputDirectory": "saurabh-portfolio/build"
-}
