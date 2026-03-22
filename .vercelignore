@@ -1,0 +1,13 @@
+node_modules
+.git
+.github
+backend
+*.log
+.env
+.env.local
+.vercel
+build
+dist
+saurabh-portfolio/node_modules
+saurabh-portfolio/build
+saurabh-portfolio/dist
