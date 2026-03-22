@@ -71,7 +71,7 @@ const Skills = () => (
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <p className="section-tag">{'//' + ' what I know'}</p>
+        <p className="section-tag">{'// what I know'}</p>
         <h2 className="section-title">Technical Skills</h2>
         <div className="section-divider" />
       </motion.div>

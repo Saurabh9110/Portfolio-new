@@ -34,7 +34,7 @@ const Training = () => (
             <p className="training-org">
               <span className="org-name">CSE Pathsala</span>
               <a
-                href="#"
+                href="#training"
                 className="cert-badge"
                 target="_blank"
                 rel="noopener noreferrer"
