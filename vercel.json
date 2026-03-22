@@ -1,6 +1,4 @@
 {
-  "buildCommand": "cd saurabh-portfolio && npm run build",
-  "outputDirectory": "saurabh-portfolio/build",
-  "devCommand": "cd saurabh-portfolio && npm start",
-  "cleanUrls": true
+  "buildCommand": "cd saurabh-portfolio && npm install && npm run build",
+  "outputDirectory": "saurabh-portfolio/build"
 }
