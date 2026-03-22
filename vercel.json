@@ -1,16 +1,6 @@
 {
-  "version": 2,
-  "builds": [
-    {
-      "src": "saurabh-portfolio/package.json",
-      "use": "@vercel/static-build",
-      "config": { "distDir": "saurabh-portfolio/build" }
-    }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "saurabh-portfolio/build/index.html"
-    }
-  ]
+  "buildCommand": "cd saurabh-portfolio && npm run build",
+  "outputDirectory": "saurabh-portfolio/build",
+  "devCommand": "cd saurabh-portfolio && npm start",
+  "cleanUrls": true
 }
