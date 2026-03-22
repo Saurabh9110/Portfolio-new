@@ -2,19 +2,15 @@
   "version": 2,
   "builds": [
     {
-      "src": "frontend/package.json",
+      "src": "saurabh-portfolio/package.json",
       "use": "@vercel/static-build",
-      "config": { "distDir": "frontend/build" }
+      "config": { "distDir": "saurabh-portfolio/build" }
     }
   ],
   "routes": [
     {
-      "src": "^/api/(.*)",
-      "dest": "/backend/server.js"
-    },
-    {
       "src": "/(.*)",
-      "dest": "frontend/build/index.html"
+      "dest": "saurabh-portfolio/build/index.html"
     }
   ]
 }
